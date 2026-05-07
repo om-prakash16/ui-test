@@ -1,18 +1,19 @@
 "use client"
 
 import { Search, ShoppingCart, MapPin, ChevronDown } from "lucide-react"
+import Link from "next/link"
 
 export function Navbar() {
   return (
     <header className="bg-card border-b border-border sticky top-0 z-50">
       <div className="max-w-7xl mx-auto flex items-center justify-between px-4 md:px-8 py-3">
         {/* Logo */}
-        <a href="/" className="flex-shrink-0">
+        <Link href="/" className="flex-shrink-0">
           <span className="text-2xl font-bold tracking-tight">
             <span className="text-primary">baj</span>
             <span className="text-accent">Go</span>
           </span>
-        </a>
+        </Link>
 
         {/* Location Selector - hidden on mobile */}
         <button className="hidden md:flex items-center gap-1 text-sm text-foreground hover:text-primary transition-colors">
